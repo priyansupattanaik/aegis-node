@@ -1095004,8 +1095004,18 @@
       "name": "@jayhackpro/jayshield",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "skilldrop-cli",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "lilith-skill",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-11-28T06:15:59.578Z",
+  "last_updated": "2026-11-29T05:34:36.120Z",
   "version": "1.0.0"
 }
