@@ -1095014,8 +1095014,23 @@
       "name": "lilith-skill",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "wechaty-puppet-bridge",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "@whuthj/dsh-frpc-darwin-arm64",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "@kui-react/checkbox",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-11-29T05:34:36.120Z",
+  "last_updated": "2026-11-30T06:07:14.133Z",
   "version": "1.0.0"
 }
