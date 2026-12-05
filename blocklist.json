@@ -1096759,8 +1096759,18 @@
       "name": "dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "@travaxis/travaxis-motion-engine",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "velnoric-schema-weaver",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-12-04T12:55:30.627Z",
+  "last_updated": "2026-12-05T05:58:27.396Z",
   "version": "1.0.0"
 }
