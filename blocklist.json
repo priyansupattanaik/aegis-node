@@ -1096769,8 +1096769,18 @@
       "name": "velnoric-schema-weaver",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "kairo-bail-f3",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "wyverent",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-12-05T05:58:27.396Z",
+  "last_updated": "2026-12-06T05:46:49.419Z",
   "version": "1.0.0"
 }
