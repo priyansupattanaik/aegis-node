@@ -1100834,8 +1100834,18 @@
       "name": "supunfernando-vip-baileys",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "terafactory",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "@corca-org/ceal-win32-x64",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-12-19T03:50:59.811Z",
+  "last_updated": "2026-12-20T03:38:50.102Z",
   "version": "1.0.0"
 }
