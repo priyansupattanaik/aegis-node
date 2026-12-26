@@ -1101539,8 +1101539,18 @@
       "name": "@gcss/win32-x64",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "@tfnb666/taffy-ver",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "oh-my-gigabytes-win32-x64",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-12-25T04:37:39.523Z",
+  "last_updated": "2026-12-26T04:34:18.608Z",
   "version": "1.0.0"
 }
