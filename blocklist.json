@@ -1101549,8 +1101549,13 @@
       "name": "oh-my-gigabytes-win32-x64",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "epismo",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-12-26T04:34:18.608Z",
+  "last_updated": "2026-12-27T04:17:01.724Z",
   "version": "1.0.0"
 }
