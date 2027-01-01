@@ -1102214,8 +1102214,13 @@
       "name": "dsh-codex-style-computer-use",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "@kestiro/cli-linux-arm64",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2026-12-31T04:58:47.293Z",
+  "last_updated": "2027-01-01T05:20:26.741Z",
   "version": "1.0.0"
 }
