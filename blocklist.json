@@ -1102219,8 +1102219,23 @@
       "name": "@kestiro/cli-linux-arm64",
       "reason": "SUPPLY_CHAIN_MALWARE_OSV",
       "severity": "CRITICAL"
+    },
+    {
+      "name": "@gpzhang2001/sharpkit-tools-darwin-arm64",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "@gpzhang2001/sharpkit-tools-win32-x64",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
+    },
+    {
+      "name": "chatly-sdk",
+      "reason": "SUPPLY_CHAIN_MALWARE_OSV",
+      "severity": "CRITICAL"
     }
   ],
-  "last_updated": "2027-01-01T05:20:26.741Z",
+  "last_updated": "2027-01-02T04:50:16.036Z",
   "version": "1.0.0"
 }
